@@ -1,0 +1,16 @@
+C:\Users\Home\Desktop\С#\Lab3\WinForm\BiblWorm\BiblWorm\obj\Debug\net8.0-windows\BiblWorm.Form1.resources
+C:\Users\Home\Desktop\С#\Lab3\WinForm\BiblWorm\BiblWorm\obj\Debug\net8.0-windows\BiblWorm.csproj.GenerateResource.cache
+C:\Users\Home\Desktop\С#\Lab3\WinForm\BiblWorm\BiblWorm\obj\Debug\net8.0-windows\BiblWorm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Home\Desktop\С#\Lab3\WinForm\BiblWorm\BiblWorm\obj\Debug\net8.0-windows\BiblWorm.AssemblyInfoInputs.cache
+C:\Users\Home\Desktop\С#\Lab3\WinForm\BiblWorm\BiblWorm\obj\Debug\net8.0-windows\BiblWorm.AssemblyInfo.cs
+C:\Users\Home\Desktop\С#\Lab3\WinForm\BiblWorm\BiblWorm\obj\Debug\net8.0-windows\BiblWorm.csproj.CoreCompileInputs.cache
+C:\Users\Home\Desktop\С#\Lab3\WinForm\BiblWorm\BiblWorm\bin\Debug\net8.0-windows\BiblWorm.exe
+C:\Users\Home\Desktop\С#\Lab3\WinForm\BiblWorm\BiblWorm\bin\Debug\net8.0-windows\BiblWorm.deps.json
+C:\Users\Home\Desktop\С#\Lab3\WinForm\BiblWorm\BiblWorm\bin\Debug\net8.0-windows\BiblWorm.runtimeconfig.json
+C:\Users\Home\Desktop\С#\Lab3\WinForm\BiblWorm\BiblWorm\bin\Debug\net8.0-windows\BiblWorm.dll
+C:\Users\Home\Desktop\С#\Lab3\WinForm\BiblWorm\BiblWorm\bin\Debug\net8.0-windows\BiblWorm.pdb
+C:\Users\Home\Desktop\С#\Lab3\WinForm\BiblWorm\BiblWorm\obj\Debug\net8.0-windows\BiblWorm.dll
+C:\Users\Home\Desktop\С#\Lab3\WinForm\BiblWorm\BiblWorm\obj\Debug\net8.0-windows\refint\BiblWorm.dll
+C:\Users\Home\Desktop\С#\Lab3\WinForm\BiblWorm\BiblWorm\obj\Debug\net8.0-windows\BiblWorm.pdb
+C:\Users\Home\Desktop\С#\Lab3\WinForm\BiblWorm\BiblWorm\obj\Debug\net8.0-windows\BiblWorm.genruntimeconfig.cache
+C:\Users\Home\Desktop\С#\Lab3\WinForm\BiblWorm\BiblWorm\obj\Debug\net8.0-windows\ref\BiblWorm.dll

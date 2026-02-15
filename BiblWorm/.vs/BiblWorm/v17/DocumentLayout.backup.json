@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WinForm\\BiblWorm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{799B4B7E-2735-45EF-9B4F-78509CCEBB67}|BiblWorm\\BiblWorm.csproj|c:\\users\\home\\desktop\\\u0441#\\lab3\\winform\\biblworm\\biblworm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{799B4B7E-2735-45EF-9B4F-78509CCEBB67}|BiblWorm\\BiblWorm.csproj|solutionrelative:biblworm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799B4B7E-2735-45EF-9B4F-78509CCEBB67}|BiblWorm\\BiblWorm.csproj|c:\\users\\home\\desktop\\\u0441#\\lab3\\winform\\biblworm\\biblworm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799B4B7E-2735-45EF-9B4F-78509CCEBB67}|BiblWorm\\BiblWorm.csproj|solutionrelative:biblworm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799B4B7E-2735-45EF-9B4F-78509CCEBB67}|BiblWorm\\BiblWorm.csproj|c:\\users\\home\\desktop\\\u0441#\\lab3\\winform\\biblworm\\biblworm\\bibl\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799B4B7E-2735-45EF-9B4F-78509CCEBB67}|BiblWorm\\BiblWorm.csproj|solutionrelative:biblworm\\bibl\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799B4B7E-2735-45EF-9B4F-78509CCEBB67}|BiblWorm\\BiblWorm.csproj|c:\\users\\home\\desktop\\\u0441#\\lab3\\winform\\biblworm\\biblworm\\bibl\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799B4B7E-2735-45EF-9B4F-78509CCEBB67}|BiblWorm\\BiblWorm.csproj|solutionrelative:biblworm\\bibl\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799B4B7E-2735-45EF-9B4F-78509CCEBB67}|BiblWorm\\BiblWorm.csproj|c:\\users\\home\\desktop\\\u0441#\\lab3\\winform\\biblworm\\biblworm\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799B4B7E-2735-45EF-9B4F-78509CCEBB67}|BiblWorm\\BiblWorm.csproj|solutionrelative:biblworm\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WinForm\\BiblWorm\\BiblWorm\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "BiblWorm\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WinForm\\BiblWorm\\BiblWorm\\Form1.Designer.cs",
+              "RelativeToolTip": "BiblWorm\\Form1.Designer.cs",
+              "ViewState": "AgIAAGsBAAAAAAAAAAAtwHkBAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:51:41.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Magazine.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WinForm\\BiblWorm\\BiblWorm\\Bibl\\Magazine.cs",
+              "RelativeDocumentMoniker": "BiblWorm\\Bibl\\Magazine.cs",
+              "ToolTip": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WinForm\\BiblWorm\\BiblWorm\\Bibl\\Magazine.cs",
+              "RelativeToolTip": "BiblWorm\\Bibl\\Magazine.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:50:33.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WinForm\\BiblWorm\\BiblWorm\\Bibl\\Book.cs",
+              "RelativeDocumentMoniker": "BiblWorm\\Bibl\\Book.cs",
+              "ToolTip": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WinForm\\BiblWorm\\BiblWorm\\Bibl\\Book.cs",
+              "RelativeToolTip": "BiblWorm\\Bibl\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:50:32.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WinForm\\BiblWorm\\BiblWorm\\Form1.cs",
+              "RelativeDocumentMoniker": "BiblWorm\\Form1.cs",
+              "ToolTip": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WinForm\\BiblWorm\\BiblWorm\\Form1.cs",
+              "RelativeToolTip": "BiblWorm\\Form1.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAUwEYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:41:37.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WinForm\\BiblWorm\\BiblWorm\\Form1.cs",
+              "RelativeDocumentMoniker": "BiblWorm\\Form1.cs",
+              "ToolTip": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WinForm\\BiblWorm\\BiblWorm\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "BiblWorm\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:04:31.906Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
